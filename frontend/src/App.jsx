@@ -16,7 +16,7 @@ function App() {
     setOutput("Running...");
     try {
       // Connect to your Backend
-      const res = await axios.post("https://cautious-system-jj75q6qjwrg6cj6vg-8000.app.github.dev/", {
+      const res = await axios.post("https://manan-mp-codenova-backend.hf.space", {
         language: language,
         code: code
       });
